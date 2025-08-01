@@ -1,0 +1,9 @@
+.wpnt-dashboard table.widefat {
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.wpnt-dashboard table th,
+.wpnt-dashboard table td {
+    padding: 8px 12px;
+}
